@@ -1,1 +1,203 @@
 /* カスタマイズ用CSS */
+/* ===== スイーツショップ風カスタマイズ ===== */
+
+/* Google Fontsのインポート */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+JP:wght@400;500;700&display=swap');
+
+/* ===== 全体のフォント ===== */
+body,
+.ec-headerTitle,
+.ec-headerTitle__title,
+.ec-headerTitle__subtitle,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+a,
+li,
+input,
+button,
+select,
+textarea,
+.ec-blockBtn,
+.ec-inlineBtn--top {
+    font-family: 'Bebas Neue', 'Noto Sans JP', sans-serif !important;
+}
+
+/* アイコンフォントは除外 */
+.fa,
+.fas,
+.far,
+.fab,
+[class^="fa-"],
+[class*=" fa-"],
+.ec-headerNav__itemIcon,
+.ec-cartNavi__icon {
+    font-family: 'Font Awesome 5 Free', 'FontAwesome' !important;
+}
+
+body {
+    background-color: #faf7f4 !important;
+}
+
+
+/* ヘッダーをベージュに */
+.ec-headerNaviRole,
+.ec-layoutRole__header {
+    background-color: #f5f0eb !important;
+}
+
+/* ボタンをダークブラウンに */
+.ec-blockBtn--action {
+    background-color: #3d2b1f !important;
+    border-color: #3d2b1f !important;
+}
+
+/* フッターをダークブラウンに */
+.ec-footerRole {
+    background-color: #3d2b1f !important;
+}
+
+.ec-footerRole a,
+.ec-footerRole p {
+    color: #f5f0eb !important;
+}
+
+/* デバッグバー非表示 */
+.ec-debugModeAlert {
+    display: none !important;
+}
+
+/* ===== ヘッダーの文字・アイコンをブラウンに ===== */
+
+/* ヘッダーのテキストリンク（新規会員登録、ログインなど） */
+.ec-headerNav__itemLink,
+.ec-headerNav__itemLink a,
+.ec-headerNaviRole a {
+    color: #3d2b1f !important;
+}
+
+/* ヘッダーのアイコン全般 */
+.ec-headerNav__itemIcon,
+.ec-headerNaviRole__cart .ec-cartNavi__icon,
+.ec-headerRole__cart .ec-cartNavi__icon {
+    color: #3d2b1f !important;
+}
+
+/* カートのアイコン */
+.ec-cartNavi,
+.ec-cartNavi__icon {
+    color: #3d2b1f !important;
+}
+
+/* ===== 黒いボックスをブラウンに ===== */
+
+
+/* 「一覧を見る」などの黒いボタン */
+.ec-inlineBtn--top,
+.ec-blockBtn--top,
+.ec-blockBtn,
+a.ec-blockBtn,
+button.ec-blockBtn {
+    background-color: #3d2b1f !important;
+    border-color: #3d2b1f !important;
+    color: #ffffff !important;
+}
+
+/* ===== 「全ての商品」プルダウンをブラウンに ===== */
+.ec-headerSearch .ec-headerSearch__category .ec-select,
+.ec-headerSearch .ec-headerSearch__category .ec-select select {
+    background-color: #3d2b1f !important;
+    color: #ffffff !important;
+}
+
+/* ===== 「一覧を見る」ボタンをブラウンに ===== */
+.ec-inlineBtn--top {
+    background-color: #3d2b1f !important;
+    border-color: #3d2b1f !important;
+    color: #ffffff !important;
+}
+
+/* ===== カテゴリーメニューバーをベージュに ===== */
+.ec-itemNav,
+.ec-itemNav__nav,
+.ec-itemNav__nav li,
+.ec-itemNav__nav li a,
+.ec-categoryNaviRole,
+.ec-categoryNaviRole .ec-itemNav,
+.ec-categoryNaviRole .ec-itemNav__nav {
+    background-color: #f5f0eb !important;
+}
+
+/* メニューバーの文字色をブラウンに */
+.ec-itemNav__nav li a {
+    color: #3d2b1f !important;
+}
+
+/* ===== カートナビの背景をベージュに ===== */
+.ec-cartNavi,
+.ec-cartNaviWrap,
+.ec-cartNaviIsset {
+    background-color: #f5f0eb !important;
+}
+
+.ec-cartNavi {
+    background-color: #f5f0eb !important;
+}
+
+/* ===== 見出しを全てダークブラウンに ===== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.ec-secHeading,
+.ec-secHeading__en,
+.ec-secHeading__ja,
+.ec-secHeading__line,
+.ec-headerTitle,
+.ec-headerTitle__title,
+.ec-headerTitle__subtitle,
+.ec-productRole__title,
+.ec-shelfGrid__item-image+p,
+.ec-newsRole__newsHeading,
+.ec-categoryRole__heading {
+    color: #3d2b1f !important;
+}
+
+/* 商品名・価格もブラウンに */
+.ec-shelfGrid__item p,
+.ec-price,
+.ec-price__price,
+.ec-price__tax {
+    color: #3d2b1f !important;
+}
+
+/* ===== ロゴ・小見出しの英語をブラウンに ===== */
+
+/* EC-CUBE SHOPロゴ */
+.ec-headerTitle .ec-headerTitle__title a,
+.ec-headerTitle__title a {
+    color: #3d2b1f !important;
+}
+
+/* CUBE GELATO ICE などの小見出し */
+.ec-secHeading__en,
+.ec-newsRole__newsHeading,
+.ec-newItemRole__listItemHeading,
+.ec-categoryRole__heading,
+.ec-newsRole__newsItem {
+    color: #3d2b1f !important;
+}
+
+/* ===== トップページのアイキャッチエリアの文字をブラウンに ===== */
+.ec-eyecatchRole__introEnTitle,
+.ec-eyecatchRole__introTitle,
+.ec-eyecatchRole__introDescription {
+    color: #3d2b1f !important;
+}
